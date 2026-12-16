@@ -125,3 +125,9 @@ openapi-generator-cli generate -i v3/api-docs -g python -o sdk/python
 # TypeScript
 openapi-generator-cli generate -i v3/api-docs -g typescript-fetch -o sdk/ts
 ```
+
+
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+Released under MIT.
+If this helps you, drop a ⭐.
